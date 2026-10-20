@@ -19,12 +19,9 @@ yarn-error.log*
 venv/
 ENV/
 env/
-.env
-.env.*
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/
 
 # Project specific
 /gpu-explainer
@@ -36,3 +33,5 @@ screenshots/
 *.jpeg
 *.png
 !browser-extension/icons/*.png
+config.bat
+node_modules
